@@ -39,7 +39,8 @@ def fmt_fixed(v: Float64, places: Int) -> String:
     if places > 0:
         var f = String(frac)
         while f.byte_length() < places:
-            f = "0" + f
+            var padded = "0" + f
+            f = padded^
         out += "." + f
     return out^
 
